@@ -866,7 +866,7 @@ function resetRegisterForm(){
   addVehicleRow($('#vehicleList'));
   $('#regErrors').hidden = true;
 }
-$('#addStudentBtn').addEventListener('click', addStudentCard);
+$('#addStudentBtn').addEventListener('click', () => addStudentCard());   // 클릭 정보가 container 자리로 넘어가지 않도록
 $('#addContactBtn').addEventListener('click', () => addContactRow($('#contactList')));
 $('#addVehicleBtn').addEventListener('click', () => addVehicleRow($('#vehicleList')));
 
